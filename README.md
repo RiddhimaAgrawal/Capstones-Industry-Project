@@ -21,4 +21,4 @@ Initial setup.
 - Anomaly detection and demand forecasting
 - Interactive dashboard and what-if analysis
 - Tests, documentation, and demo
-'@ | Set-Content README.md
+'@ | Set-Content README.md# Capstones-Industry-Project
